@@ -43,7 +43,7 @@
   "devDependencies": {
     "bun-types": "latest",
     "ethers": "^6.8.1",
-    "fuels": "^0.67.0"
+    "fuels": "^0.102.0"
   },
   "peerDependencies": {
     "typescript": "^5.0.0"
